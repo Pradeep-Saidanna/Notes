@@ -566,4 +566,4 @@ Twitter-X/
 ```
 
 ---
-*Created by Antigravity - Powered by Google DeepMind.*
+*Created by Pradeep.*
